@@ -1,0 +1,38 @@
+figure,panel,group,file_column,n_file,statistic,published_measured,file_value,diff,diff_px,tolerance,agrees
+Fig. 6,Nuclear count,OSCC,OSCC_Nuclear_Count,20,whisker_high,5918.605,5914.650,+3.955,+0.3,20.930,yes
+Fig. 6,Nuclear count,OSCC,OSCC_Nuclear_Count,20,q3,5681.395,5680.097,+1.298,+0.1,20.930,yes
+Fig. 6,Nuclear count,OSCC,OSCC_Nuclear_Count,20,median,5513.953,5511.180,+2.773,+0.2,20.930,yes
+Fig. 6,Nuclear count,OSCC,OSCC_Nuclear_Count,20,q1,5423.256,5412.407,+10.848,+0.8,20.930,yes
+Fig. 6,Nuclear count,OSCC,OSCC_Nuclear_Count,20,whisker_low,5025.581,5014.910,+10.671,+0.8,20.930,yes
+Fig. 6,Nuclear count,OSCC,OSCC_Nuclear_Count,20,outlier_1,4865.116,4863.060,+2.056,+0.1,20.930,yes
+Fig. 6,Nuclear count,NO,NO_H_Score,20,all,,,,,,not readable
+Fig. 6,Mean fluorescence intensity,OSCC,OSCC_Mean_Fluorescence_Intensity_MFI,20,whisker_high,39.104,39.134,-0.029,-0.3,0.134,yes
+Fig. 6,Mean fluorescence intensity,OSCC,OSCC_Mean_Fluorescence_Intensity_MFI,20,q3,36.642,36.601,+0.040,+0.5,0.134,yes
+Fig. 6,Mean fluorescence intensity,OSCC,OSCC_Mean_Fluorescence_Intensity_MFI,20,median,35.119,35.086,+0.033,+0.4,0.134,yes
+Fig. 6,Mean fluorescence intensity,OSCC,OSCC_Mean_Fluorescence_Intensity_MFI,20,q1,33.149,33.119,+0.030,+0.3,0.134,yes
+Fig. 6,Mean fluorescence intensity,OSCC,OSCC_Mean_Fluorescence_Intensity_MFI,20,whisker_low,28.000,27.947,+0.053,+0.6,0.134,yes
+Fig. 6,Mean fluorescence intensity,NO,NO_Mean_Fluorescence_Intensity_MFI,20,whisker_high,6.955,7.000,-0.045,-0.5,0.134,yes
+Fig. 6,Mean fluorescence intensity,NO,NO_Mean_Fluorescence_Intensity_MFI,20,q3,4.537,4.518,+0.019,+0.2,0.134,yes
+Fig. 6,Mean fluorescence intensity,NO,NO_Mean_Fluorescence_Intensity_MFI,20,median,2.612,2.608,+0.004,+0.0,0.134,yes
+Fig. 6,Mean fluorescence intensity,NO,NO_Mean_Fluorescence_Intensity_MFI,20,q1,2.030,2.000,+0.030,+0.3,0.134,yes
+Fig. 6,Mean fluorescence intensity,NO,NO_Mean_Fluorescence_Intensity_MFI,20,whisker_low,1.224,1.250,-0.026,-0.3,0.134,yes
+Fig. 6,H-score,OSCC,OSCC_H_Score,20,whisker_high,54.390,54.412,-0.022,-0.2,0.185,yes
+Fig. 6,H-score,OSCC,OSCC_H_Score,20,q3,42.121,42.090,+0.031,+0.3,0.185,yes
+Fig. 6,H-score,OSCC,OSCC_H_Score,20,median,34.969,34.984,-0.015,-0.1,0.185,yes
+Fig. 6,H-score,OSCC,OSCC_H_Score,20,q1,31.578,31.612,-0.033,-0.3,0.185,yes
+Fig. 6,H-score,OSCC,OSCC_H_Score,20,whisker_low,18.446,18.463,-0.017,-0.1,0.185,yes
+Fig. 6,H-score,NO,NO_Nuclear_Count,20,whisker_high,10.000,10.000,+0.000,+0.0,0.185,yes
+Fig. 6,H-score,NO,NO_Nuclear_Count,20,q3,7.596,7.625,-0.029,-0.2,0.185,yes
+Fig. 6,H-score,NO,NO_Nuclear_Count,20,median,6.054,6.150,-0.096,-0.8,0.185,yes
+Fig. 6,H-score,NO,NO_Nuclear_Count,20,q1,4.760,4.700,+0.060,+0.5,0.185,yes
+Fig. 6,H-score,NO,NO_Nuclear_Count,20,whisker_low,2.170,2.200,-0.030,-0.2,0.185,yes
+Fig. 7,7a OSCC nuclear,Nuclear,OSCC_CEdG_Expression_level,21,whisker_high,85.764,84.024,+1.741,+7.5,0.467,no
+Fig. 7,7a OSCC nuclear,Nuclear,OSCC_CEdG_Expression_level,21,q3,73.862,75.730,-1.868,-8.0,0.467,no
+Fig. 7,7a OSCC nuclear,Nuclear,OSCC_CEdG_Expression_level,21,median,69.312,69.517,-0.205,-0.9,0.467,yes
+Fig. 7,7a OSCC nuclear,Nuclear,OSCC_CEdG_Expression_level,21,q1,63.594,66.892,-3.298,-14.1,0.467,no
+Fig. 7,7a OSCC nuclear,Nuclear,OSCC_CEdG_Expression_level,21,whisker_low,55.426,56.084,-0.658,-2.8,0.467,no
+Fig. 7,7b NO nuclear,Nuclear,NO_CEdG_Expression_level,21,whisker_high,12.004,7.230,+4.774,+117.1,0.082,no
+Fig. 7,7b NO nuclear,Nuclear,NO_CEdG_Expression_level,21,q3,7.235,4.571,+2.664,+65.3,0.082,no
+Fig. 7,7b NO nuclear,Nuclear,NO_CEdG_Expression_level,21,median,4.524,2.769,+1.755,+43.1,0.082,no
+Fig. 7,7b NO nuclear,Nuclear,NO_CEdG_Expression_level,21,q1,2.140,2.000,+0.140,+3.4,0.082,no
+Fig. 7,7b NO nuclear,Nuclear,NO_CEdG_Expression_level,21,whisker_low,1.202,1.250,-0.048,-1.2,0.082,yes
